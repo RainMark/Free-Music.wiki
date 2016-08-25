@@ -116,6 +116,10 @@ print(data_list)
 sk.close()
 #+END_SRC
 **** 总结
-相关协议还在开发设计中，逐渐会变得清晰明了的。所有协议中提到的消息类型定义在这个文件中: \\
-[[https://raw.githubusercontent.com/RainMark/Free-Music/python-dev/src/include/data_type.py]] \\
+相关协议还在开发设计中，逐渐会变得清晰明了的。所有协议中提到的消息类型定义在这个文件中: 
+#+BEGIN_SRC
+#+END_SRC
+[[https://raw.githubusercontent.com/RainMark/Free-Music/python-dev/src/include/data_type.py]]
+#+BEGIN_SRC
+#+END_SRC
 若客户端不是 python 代码，只要保证在发送数据前 utf-8 编码，接受数据后 utf-8 解码即可。
